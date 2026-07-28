@@ -1,9 +1,8 @@
-// import React from "react";
 import { useRef } from "react";
 import { IoIosArrowDown } from "react-icons/io";
 import Post from "./Post";
 
-const Feed = () => {
+const MyJournals = () => {
   const textareaRef = useRef(null);
 
   const handleInput = () => {
@@ -18,7 +17,7 @@ const Feed = () => {
   };
 
   return (
-    <div className="w-full h-full">
+    <div className="w-full h-full border-x-2 border-white/20 scroll-auto">
       <div className="w-full min-h-44 flex border-b border-white/20 text-white">
         <div className="flex justify-center items-start p-2">
           <img
@@ -37,21 +36,28 @@ const Feed = () => {
             />
           </div>
           <div className="w-full flex justify-between items-center px-2 pb-2">
-            <button className="flex justify-center items-center gap-2 border border-white/20 text-white/80 rounded-4xl py-1 px-2">
+            <button className="flex justify-center items-center gap-2 border border-white/20 text-white/80 rounded-4xl py-1 px-2 cursor-pointer">
               <span>Share As</span>
               <IoIosArrowDown />
             </button>
-            <button className="flex justify-center items-center gap-2 border border-white/20 text-white/80 rounded-4xl py-1 px-2">
+            <button className="flex justify-center items-center gap-2 border border-white/20 text-white/80 rounded-4xl py-1 px-2 cursor-pointer">
               Post
             </button>
           </div>
         </div>
       </div>
-
       {/* Comm Posts */}
-      <Post />
+      <div className="h-110 overflow-y-auto [&::-webkit-scrollbar]:hidden">
+        <Post />
+        <Post />
+        <Post />
+        <Post />
+        <Post />
+        <Post />
+        <Post />
+      </div>
     </div>
   );
 };
 
-export default Feed;
+export default MyJournals;

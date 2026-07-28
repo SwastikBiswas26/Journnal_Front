@@ -1,27 +1,14 @@
-// import React from "react";
-import Navbar from "./components/Navbar";
-import Feed from "./components/Feed";
+import AppRoutes from "./routes/AppRoutes";
 
 const App = () => {
   return (
-    <div className="w-screen h-screen min-h-screen bg-[#000000]">
-      <div className="w-full h-full flex justify-center items-center pr-24">
-        {/* Feed */}
-        <div className="w-180 h-full flex flex-col items-center border-x border-white/20">
-          {/* navbar */}
-          <Navbar />
-
-          {/* my message area on comm page */}
-          <Feed />
-        </div>
-      </div>
+    <div className="w-screen h-screen min-h-screen flex justify-center items-center bg-[#000000]">
+      <AppRoutes />
     </div>
   );
 };
 
 export default App;
-
-// Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quod veritatis veniam, placeat ipsum cupiditate natus numquam corrupti, voluptatibus ut iste ab libero, quas quos repellendus tenetur! Quis officia animi culpa voluptas in odit alias cumque repellat eum cupiditate, quos voluptates!
 
 // Today i made biriyani in my way. Here, it is :
 // ------------------------------------------------
