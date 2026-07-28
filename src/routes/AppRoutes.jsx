@@ -8,7 +8,8 @@ import SignUp from "../pages/public/SignUp";
 import AppLayout from "../layouts/AppLayout";
 import Feed from "../pages/app/Feed";
 import MyJournals from "../pages/app/MyJournals";
-// import ProtectedRoutes from "./ProtectedRoutes";
+import Profile from "../pages/app/Profile";
+import ProtectedRoutes from "./ProtectedRoutes";
 
 const AppRoutes = () => {
   return (
@@ -20,16 +21,17 @@ const AppRoutes = () => {
         <Route path="/signup" element={<SignUp />} />
       </Route>
 
-      {/* <Route
+      {/* Protected Routes */}
+      <Route
         element={
           <ProtectedRoutes>
             <AppLayout />
           </ProtectedRoutes>
         }
-      > */}
-      <Route element={<AppLayout />}>
+      >
         <Route path="/app" element={<Feed />} />
         <Route path="/app/myjournal" element={<MyJournals />} />
+        <Route path="/app/profile" element={<Profile />} />
       </Route>
     </Routes>
   );
